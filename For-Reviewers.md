@@ -1,0 +1,4 @@
+- Could the code be DRYed out? Is there a lot of code duplication?
+- Are there user interface improvements that could be made?
+- Are there performance improvements that could be made?
+- Is documentation (vignettes/examples/demos) adequate?
