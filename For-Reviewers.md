@@ -2,3 +2,4 @@
 - Are there user interface improvements that could be made?
 - Are there performance improvements that could be made?
 - Is documentation (vignettes/examples/demos) adequate?
+- Does the package seem like a good fit for rOpenSci?
