@@ -1,12 +1,13 @@
 # General Review criteria
 
 -   Does the code comply with general principles in the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html)?
--   Does the code comply with the [ROpenSci packaging guide](https://github.com/ropensci/packaging_guide)?
-    - Could the code be DRYed out? Is there a lot of code duplication?
-    - Are there user interface improvements that could be made?
-    - Are there performance improvements that could be made?
-    - Is documentation (installation instructions/vignettes/examples/demos) clear and sufficient?
+-   Are there improvements that could be made to the code style? [ROpenSci packaging guide](https://github.com/ropensci/packaging_guide)?
+- Is there a lot of code duplication in the package?
+- Are there user interface improvements that could be made?
+- Are there performance improvements that could be made?
+- Is the documentation (installation instructions/vignettes/examples/demos) clear and sufficient?
 
+_Also ensure that_  
 -  Check that tests pass for you locally.
 -  Run the vingettes and README examples.
 -  Examine source of package functions (both exported and unexported)

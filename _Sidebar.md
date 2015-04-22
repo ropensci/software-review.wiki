@@ -9,5 +9,6 @@
 * [[Continuous integration|Continuous-Integration]]
 * [[Writing tests|Writing-tests]]
 * [[Software Licenses|Software-licenses]]
+* [[Common CRAN issues|CRAN-gotchas]]
 
 ----
