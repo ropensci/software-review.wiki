@@ -1,0 +1,2 @@
+
+# Acceptable software licenses
