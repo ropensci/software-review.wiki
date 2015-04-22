@@ -8,9 +8,8 @@
 - Is the documentation (installation instructions/vignettes/examples/demos) clear and sufficient?
 
 _Also ensure that_  
--  Check that tests pass for you locally.
--  Run the vingettes and README examples.
--  Examine source of package functions (both exported and unexported)
+-  tests pass for you locally.
+-  vingettes and README examples run without issues.
 
 ## Submitting the review
 
