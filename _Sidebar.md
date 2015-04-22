@@ -8,5 +8,6 @@
 
 * [[Continuous integration|CI]]
 * [[Writing tests|tests]]
+* [[Software Licenses|licenses]]
 
 ----
