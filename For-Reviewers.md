@@ -7,12 +7,10 @@
     - Are there performance improvements that could be made?
     - Is documentation (installation instructions/vignettes/examples/demos) clear and sufficient?
 
-Review procedures:
-
 -  Check that tests pass for you locally.
 -  Run the vingettes and README examples.
 -  Examine source of package functions (both exported and unexported)
 
-Submitting the review
+## Submitting the review
 
 - Please strive to complete your review in a timely manner. Comments are welcome in the same issue as a package onboarding request. If your review comes as a series of issues, please submit those directly to the authors' repository and make a note in the review issue.
