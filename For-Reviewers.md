@@ -1,6 +1,6 @@
 # General Review criteria
 
--   Does the code comply with general principles in the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html)?
+-   Does the code comply with general principles in the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html)? Also [see](https://github.com/thoughtbot/guides/tree/master/code-review)  
 -   Are there improvements that could be made to the code style? [ROpenSci packaging guide](https://github.com/ropensci/packaging_guide)?
 - Is there a lot of code duplication in the package?
 - Are there user interface improvements that could be made?
