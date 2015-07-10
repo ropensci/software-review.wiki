@@ -9,7 +9,7 @@
 
 _Also ensure that_  
 -  tests pass for you locally.
--  vingettes and README examples run without issues.
+-  vignettes and README examples run without issues.
 - and last but not least, please be respectful and kind to the authors in your reviews.
 
 ## Submitting the review
