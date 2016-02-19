@@ -1,5 +1,7 @@
 Reviewers should refer to the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html) for general principles of review.  [This post](https://github.com/thoughtbot/guides/tree/master/code-review) is also useful.
 
+We encourage you to ask questions and provide feedback on the review process on our [forum](https://discuss.ropensci.org). 
+
 # General Review criteria
 
 -   Does the code comply with general principles in the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html)?
