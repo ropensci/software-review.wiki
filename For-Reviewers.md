@@ -1,4 +1,4 @@
-Reviewers should refer to the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html) for general principles of review.  This [post](https://github.com/thoughtbot/guides/tree/master/code-review) is also useful.
+Reviewers should refer to the [Mozilla reviewing guide](https://mozillascience.github.io/codeReview/review.html) for general principles of review.  [This post](https://github.com/thoughtbot/guides/tree/master/code-review) is also useful.
 
 # General Review criteria
 
