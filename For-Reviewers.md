@@ -12,7 +12,7 @@ Reviewers should refer to the [Mozilla reviewing guide](https://mozillascience.g
 
 _Also ensure that_  
 -  tests pass for you locally.
--  vignettes and READM, and documentation examples run without issues.
+-  vignettes, README, and documentation examples run without issues.
 -  and last but not least, please be respectful and kind to the authors in your reviews.
 
 ## Submitting the review
