@@ -8,7 +8,6 @@
 - @jennybc `assertr`
 - @ateucher `Ropenaq`
 - @aammd `Ropenaq`
-- @petermeissner `petermeissner`
 - @Ironholds `robotstxt`
 - @stewid `rrlite` 
 - @noamross `textreuse` 
