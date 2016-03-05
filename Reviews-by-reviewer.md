@@ -1,14 +1,14 @@
-- @richfitz `assertr`, `robotstxt`
-- @karthik `oai`
-- @sckott `stplanr`, `rotl`
-- @Robinlovelace `rnaturalearth`
-- @jooolia `rusda`, `FedData`
-- @jeroenooms `rrlite`, `rsdmx`
-- @lmullen `rnaturalearth`
-- @jennybc `assertr`
-- @ateucher `Ropenaq`
-- @aammd `Ropenaq`
-- @Ironholds `robotstxt`
-- @stewid `rrlite` 
-- @noamross `textreuse`, `rfishbase`, `geojsonio`
-- @layamane `rfishbase`
+- [@richfitz](https://github.com/richfitz) `assertr`, `robotstxt`
+- [@karthik](https://github.com/karthik) `oai`
+- [@sckott](https://github.com/sckott) `stplanr`, `rotl`
+- [@Robinlovelace](https://github.com/Robinlovelace) `rnaturalearth`
+- [@jooolia](https://github.com/jooolia) `rusda`, `FedData`
+- [@jeroenooms](https://github.com/jeroenooms) `rrlite`, `rsdmx`
+- [@lmullen](https://github.com/lmullen) `rnaturalearth`
+- [@jennybc](https://github.com/jennybc) `assertr`
+- [@ateucher](https://github.com/ateucher) `Ropenaq`
+- [@aammd](https://github.com/aammd) `Ropenaq`
+- [@Ironholds](https://github.com/Ironholds) `robotstxt`
+- [@stewid](https://github.com/stewid) `rrlite` 
+- [@noamross](https://github.com/noamross) `textreuse`, `rfishbase`, `geojsonio`
+- [@layamane](https://github.com/layamane) `rfishbase`
