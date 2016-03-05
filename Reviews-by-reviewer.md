@@ -1,0 +1,14 @@
+- @richfitz `assertr`, `robotstxt`
+- @karthik `oai`
+- @sckott `stplanr`, `rotl`
+- @Robinlovelace `rnaturalearth`
+- @jooolia `rusda`, `FedData`
+- @jeroenooms `rrlite`, `rsdmx`
+- @lmullen `rnaturalearth`
+- @jennybc `assertr`
+- @ateucher `Ropenaq`
+- @aammd `Ropenaq`
+- @petermeissner `petermeissner`
+- @Ironholds `robotstxt`
+- @stewid `rrlite` 
+- @noamross `textreuse` 
