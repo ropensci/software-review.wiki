@@ -12,3 +12,4 @@
 - [@stewid](https://github.com/stewid) `rrlite` 
 - [@noamross](https://github.com/noamross) `textreuse`, `rfishbase`, `geojsonio`
 - [@layamane](https://github.com/layamane) `rfishbase`
+- [@jhollist](https://github.com/jhollist) `osmplotr`
