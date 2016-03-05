@@ -10,4 +10,5 @@
 - @aammd `Ropenaq`
 - @Ironholds `robotstxt`
 - @stewid `rrlite` 
-- @noamross `textreuse` 
+- @noamross `textreuse`, `rfishbase`
+- @layamane `rfishbase`
