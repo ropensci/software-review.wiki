@@ -1,6 +1,6 @@
 Instead of manually reminding authors/reviewers to do X or Y, we thought we'd try to make a robot to do these reminders. 
 
-___Heythere__ ([https://github.com/ropenscilabs/heythere](https://github.com/ropenscilabs/heythere)) is our Ruby application that runs on Heroku. 
+__Heythere__ ([https://github.com/ropenscilabs/heythere](https://github.com/ropenscilabs/heythere)) is our Ruby application that runs on Heroku. 
 
 the process heythere goes through each day at about 530 pm:
 
