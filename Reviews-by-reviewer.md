@@ -1,6 +1,6 @@
 - [@richfitz](https://github.com/richfitz) `assertr`, `robotstxt`
 - [@karthik](https://github.com/karthik) `oai`
-- [@sckott](https://github.com/sckott) `stplanr`, `rotl`
+- [@sckott](https://github.com/sckott) `stplanr`, `rotl`, `rgeospatialquality`
 - [@Robinlovelace](https://github.com/Robinlovelace) `rnaturalearth`
 - [@jooolia](https://github.com/jooolia) `rusda`, `FedData`
 - [@jeroenooms](https://github.com/jeroenooms) `rrlite`, `rsdmx`
